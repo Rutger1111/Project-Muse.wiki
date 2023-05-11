@@ -4,9 +4,11 @@
 
 # Code Conventions:
 script names are always camelcase
+
 script names are always what you want the script to do
 
 make classes with the single responsibility principle in mind meaning that each class only has it's own responsibilities and if you need to add others you make a new class for that
+
 keep your code as DRY as possible meaning don't repeat yourself
 
 variables always private unless really can't be private
@@ -24,6 +26,7 @@ functions are always camelcase
 
 put as little code as possible in the start and update functions especially in the update ask yourself the question does this HAVE to be here or can it have it's own function
 
+use var if you want to make a new variable inside a function
 
 # Trello Conventions:
 when you want to add a userstory pit it in the userstory wishlist in the product backlog then afterwards we all decide if we are gonna keep it or not
