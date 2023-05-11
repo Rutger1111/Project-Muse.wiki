@@ -34,3 +34,10 @@ if we are gonna make a userstory we move it from the product backlog to the user
 
 when you find a bug in the game please put it in the bug list in the product backlog
 
+wanneer iemand een userstory wilt beginnen maakt diegene eerst de todo's en daarna kan die gene beginnen met de todo's
+
+als een userstory af is gaan de to do's naar ready for review en doe je een ready for review label aan de userstory
+
+als een userstory gereviewd is en is gemerged gaan de todo's naar sprint becklog niet de userstory die blijft in de lijst
+
+bij elke sprint review gaan we over alle userstories en kijken we welke naar done gesleept kunnen worden
