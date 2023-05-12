@@ -3,7 +3,7 @@
 
 
 # Code Conventions:
-script names are always camelcase
+script names are always PascalCase
 
 script names are always what you want the script to do
 
@@ -13,7 +13,7 @@ keep your code as DRY as possible meaning don't repeat yourself
 
 variables always private unless really can't be private
 
-variables always pascalcase
+variables always camalCase
 
 always an underscore for private unless it is serialisable
 
