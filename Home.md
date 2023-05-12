@@ -22,7 +22,7 @@ example private bool _canDoSomething;
 2nd example private bool _isAbleToDoSomething;
 [serialisefield] private bool canStillDoSomething;
 
-functions are always camelcase
+functions are always PascalCase
 
 put as little code as possible in the start and update functions especially in the update ask yourself the question does this HAVE to be here or can it have it's own function
 
