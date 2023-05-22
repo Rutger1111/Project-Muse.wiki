@@ -1,6 +1,8 @@
 # we hebben sprints van 2 weken
 # GitHub Conventions:
+when making a feature branch you call it feature/(then the name of the branch)
 
+when you want to merch something to develop you first make a pull request then when it's reviewed it can be merged to develop
 
 # Code Conventions:
 script names are always PascalCase
